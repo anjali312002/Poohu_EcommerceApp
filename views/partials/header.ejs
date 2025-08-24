@@ -1,0 +1,16 @@
+<header class="shadow-md  p-4 flex items-center justify-between">
+    <a href="/" class="text-2xl font-bold">Poohu</a>
+    <% var isloggedin = typeof isloggedin !== "undefined" ? isloggedin:true %>
+    
+  <% if(isloggedin) {%>
+
+    <nav class="flex gap-5 font-bold text-xl">
+        <a href="/products/shop">Shop</a>
+        <a href="/cart">Cart</a>
+        <a href="/users/myaccount">My Account</a>
+       <a class="text-red-500" href="/users/logout">Logout</a>
+   </nav> 
+   
+  <%}%>
+   
+</header>

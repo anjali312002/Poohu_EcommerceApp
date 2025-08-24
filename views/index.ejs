@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <%- include('partials/header') %>
+  <!-- sign up page -->
+
+    <div class="  m-auto flex justify-center items-center flex-col mt-9">
+        <div class="w-2/3 text-left">
+          <h2 class="text-4xl font-bold  mb-7">Welcome to <span class="text-red-700"> Poohu Collection </span> </h2>
+          <p class="text-xl mb-8">A place where you find beautiful things made with love and care."</p>
+        </div>
+          <div class="w-2/3 text-left">
+          <p class="font-bold text-2xl mb-5">Create your Account</p>
+        </div>
+        <form class=" w-full flex justify-center flex-col items-center" method="post" action="/users/register">
+        <input type="text" name="username" class="block text-xl p-3 w-2/3 rounded-lg bg-gray-200" placeholder="Enter your Name">
+        <input type="email" name="email" class="block text-xl p-3 w-2/3 mt-3 rounded-lg bg-gray-200" placeholder="Enter your email">
+        <input type="password" name="password" class="block text-xl w-2/3 mt-3 p-3 rounded-lg bg-gray-200" placeholder="Enter your password">
+        <button type="submit" class="bg-blue-500 mt-4 p-2  text-2xl text-white rounded-lg">Submit</button>
+    </form>
+   </div>
+
+<!-- login page -->
+   <div class=" m-auto flex justify-center items-center flex-col mt-9">
+    
+      <div class="w-2/3 text-left">
+      <p class="font-bold text-2xl mb-5">Login your Account</p>
+    </div>
+      <form class=" w-full flex justify-center flex-col items-center" method="post" action="/users/login">
+   
+    <input type="email" name="email" class="block text-xl p-3 w-2/3 mt-3 rounded-lg bg-gray-200" placeholder="Enter your email">
+    <input type="password" name="password" class="block text-xl w-2/3 mt-3 p-3 rounded-lg bg-gray-200" placeholder="Enter your password">
+    <button type="submit" class="bg-blue-500 mt-4 p-2  text-2xl text-white rounded-lg">Login</button>
+</form>
+
+</div>
+</body>
+</html>

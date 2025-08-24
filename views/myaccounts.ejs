@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+  
+    <%- include('partials/header') %>
+    <div class="order-container">
+        <%user.orders.forEach((order)=>{%>
+            <div  class="bg-gray-100 mt-6">
+                <p class="font-bold text-2xl">Order Detail <%=count++ %></p>
+                <% order.products.forEach((prod) => { %> 
+                    <p><%=prod.product.productname%> - <%=prod.quantity%> (Rs.<%=prod.product.price%>) </p>
+
+                <% }) %>
+               
+                <p>Total price Rs.<%=order.totalprice%></p>
+                <p>Order date - <%=order.orderDate%></p>
+              </div>
+    <%    }) %>
+     
+      
+    </div>
+
+</body>
+</html>
